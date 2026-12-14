@@ -1,0 +1,43 @@
+{
+  "october_validation": {
+    "baseline_median_rpm": {
+      "MAE": 197.93575667484026,
+      "RMSE": 294.49547963574247,
+      "MAPE_%": 9.275418812249873
+    },
+    "baseline_ridge_log_rate": {
+      "MAE": 56.32461631381337,
+      "RMSE": 110.47351645709608,
+      "MAPE_%": 2.999082224014327
+    },
+    "lgbm_log_rate": {
+      "MAE": 50.04773844737773,
+      "RMSE": 109.74917822440236,
+      "MAPE_%": 2.3399314390243684
+    },
+    "lgbm_log_rpm": {
+      "MAE": 54.3680194620924,
+      "RMSE": 116.60611157212979,
+      "MAPE_%": 2.418785695957806
+    },
+    "lgbm_ensemble5_chosen": {
+      "MAE": 49.99375248596291,
+      "RMSE": 109.69591705327687,
+      "MAPE_%": 2.330122812990778
+    }
+  },
+  "chosen_target": "lgbm_log_rate",
+  "best_iteration_oct": 194,
+  "median_rpm_jan_sep": 2.142503866286818,
+  "validation_pred_stats": {
+    "min": 204.78,
+    "median": 2029.12,
+    "mean": 2355.163250833333,
+    "max": 6649.47
+  },
+  "december_pred_stats": {
+    "min": 861.0421029437755,
+    "max": 866.7136988727794,
+    "mean": 865.3339751899686
+  }
+}
